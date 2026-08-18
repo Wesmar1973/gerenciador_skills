@@ -1,3 +1,8 @@
+---
+tecnologia: "Python"
+status: "Concluído"
+---
+
 # 🛠️ Skill: formatador-markdown-ia
 
 - **Categoria:** automations

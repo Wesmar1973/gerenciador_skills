@@ -1,3 +1,8 @@
+---
+tecnologia: "React"
+status: "Concluído"
+---
+
 # 🛠️ Skill: botao-loading-acessivel
 
 - **Categoria:** frontend

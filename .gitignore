@@ -1,0 +1,16 @@
+# Arquivos de configuração do PyCharm
+.idea/
+*.iml
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
